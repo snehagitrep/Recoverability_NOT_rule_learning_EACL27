@@ -1,0 +1,122 @@
+paths:
+  human_audio: data/human/audio
+  human_vowel_boundaries: data/human/vowel_boundaries.json
+  human_ground_truth: data/human/master_ground_truth.json
+  human_annotations: data/human/annotations_master.csv
+  tts_audio: data/tts/audio
+  tts_textgrids: data/tts/textgrids
+  stimuli: stimuli/nonwords.csv
+  work: work
+  results: results
+
+models:
+  xlsr300m: facebook/wav2vec2-xls-r-300m
+  mms300m: facebook/mms-300m
+  w2v2large: facebook/wav2vec2-large
+  hubert_large: facebook/hubert-large-ll60k
+
+model_labels:
+  xlsr300m: XLS-R-300m
+  mms300m: MMS-300m
+  w2v2large: wav2vec2-large
+  hubert_large: HuBERT-large
+
+layers:
+  n_hidden_states: 25
+  vowel_atr: {xlsr300m: 22, mms300m: 22, w2v2large: 7, hubert_large: 2}
+  word_harmony: {xlsr300m: 18, mms300m: 6, w2v2large: 7, hubert_large: 14}
+
+audio:
+  sample_rate: 16000
+  frame_rate: 50
+
+ssl_extraction:
+  local_files_only: false
+  masked_batch_size: 64
+  masked_device: cpu
+
+seeds:
+  global: 42
+  bootstrap: 2025
+  masking: 314159
+  tts_first_seed: 42
+  tts_n_realizations: 5
+
+cv:
+  n_splits: 5
+  group: lexeme_id
+
+probe:
+  C: 1.0
+  solver: lbfgs
+  max_iter: 1000
+
+bootstrap:
+  replicates: 10000
+  confidence: 0.95
+
+permutation:
+  n_permutations: 5
+
+mask:
+  mode: context_rms_noise
+  crossfade_ms: 5
+
+mfcc:
+  sample_rate: 16000
+  n_fft: 400
+  win_length: 400
+  hop_length: 160
+  n_mels: 40
+  n_mfcc: 13
+  fmin: 20
+  fmax: 8000
+
+f1:
+  sample_rate: 16000
+  window_length_sec: 0.025
+  time_step_sec: 0.005
+  lpc_order: 12
+  max_formant_hz: 5000.0
+  n_formants: 1
+  valid_f1_range_hz: [50.0, 1500.0]
+
+human_corpus:
+  expected_words: 2422
+  expected_vowels: 7155
+  expected_eligible_words: 2421
+  expected_eligible_vowels: 7152
+  expected_lexemes: 53
+
+vowel_mapping:
+  i: {canonical: high_front_plus_atr, atr: 1, trigger: true}
+  u: {canonical: high_back_plus_atr, atr: 1, trigger: true}
+  e: {canonical: nonhigh_front_plus_atr, atr: 1, trigger: false}
+  o: {canonical: nonhigh_back_plus_atr, atr: 1, trigger: false}
+  "ɛ": {canonical: nonhigh_front_minus_atr, atr: 0, trigger: false}
+  "ʊ": {canonical: high_back_minus_atr, atr: 0, trigger: false}
+  "ɔ": {canonical: nonhigh_back_minus_atr, atr: 0, trigger: false}
+  "ɑ": {canonical: low_back_minus_atr_blocker, atr: 0, trigger: false, blocker: true}
+
+tts:
+  languages: [assamese, bengali, english]
+  systems: [indic_parler, mms]
+  expected_tokens: 5760
+  indic_parler:
+    model_id: ai4bharat/indic-parler-tts
+    description: "{speaker} speaks at a moderate pace with a balanced pitch in a very close-sounding recording. The speech is clear and natural with high recording quality and minimal background noise."
+    voice_gender: male
+    speakers: {assamese: Amit, bengali: Arjun, english: Thoma}
+    audio_dir: "{language}/indic_parler/male_{speaker}"
+    textgrid_dir: {assamese: indic_parler/assamese, bengali: indic_parler/bengali, english: indic_parler/english}
+    textgrid_tier: {assamese: vowels_ipa, bengali: vowels_ipa, english: phones}
+  mms:
+    model_ids: {assamese: facebook/mms-tts-asm, bengali: facebook/mms-tts-ben, english: facebook/mms-tts-eng}
+    voice_gender: male
+    voice_name: default
+    audio_dir: "with_carrier/{language}/mms/male_default"
+    encoder_audio_dir: "target_only_mms/{language}/mms/male_default"
+    textgrid_dir: {assamese: mms_target_only/assamese, bengali: mms_target_only/bengali, english: mms_target_only/english}
+    textgrid_tier: {assamese: vowels_ipa, bengali: vowels_ipa, english: vowels_ipa}
+
+tts_vowel_atr: {i: 1, u: 1, e: 1, o: 1, "ɛ": 0, "ʊ": 0, "ɔ": 0, "ɑ": 0}

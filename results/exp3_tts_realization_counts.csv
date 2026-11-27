@@ -1,0 +1,7 @@
+language,tts_system,items_requested,wavs_generated,successfully_aligned,retained,excluded,vowels_retained,missing_audio,missing_textgrid,vowel_count_mismatch,not_tracked_by_alignment_metadata
+assamese,indic_parler,960,959,718,718,242,2156,1,4,237,0
+bengali,indic_parler,960,960,719,719,241,2156,0,2,239,0
+english,indic_parler,960,960,871,871,89,2620,0,85,4,0
+assamese,mms,960,960,960,960,0,2880,0,0,0,0
+bengali,mms,960,960,960,960,0,2880,0,0,0,0
+english,mms,960,960,960,960,0,2880,0,0,0,0

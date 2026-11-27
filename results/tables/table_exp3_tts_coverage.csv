@@ -1,0 +1,7 @@
+tts_system,language,items_requested,retained,excluded,vowels_retained
+indic_parler,assamese,960,718,242,2156
+indic_parler,bengali,960,719,241,2156
+indic_parler,english,960,871,89,2620
+mms,assamese,960,960,0,2880
+mms,bengali,960,960,0,2880
+mms,english,960,960,0,2880

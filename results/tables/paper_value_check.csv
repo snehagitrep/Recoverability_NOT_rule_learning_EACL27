@@ -1,0 +1,69 @@
+quantity,paper,regenerated,match
+Exp1 vowel ATR xlsr300m,86.0,86.0,True
+Exp1 vowel ATR mms300m,86.3,86.3,True
+Exp1 vowel ATR w2v2large,83.6,83.6,True
+Exp1 vowel ATR hubert_large,83.9,83.9,True
+Exp2 pre-encoding xlsr300m,71.2,71.2,True
+Exp2 pre-encoding mms300m,70.3,70.3,True
+Exp2 pre-encoding w2v2large,65.1,65.1,True
+Exp2 pre-encoding hubert_large,67.0,67.0,True
+Exp2 directional bias estimate xlsr300m,-6.2,-6.2,True
+Exp2 directional bias ci_low xlsr300m,-13.2,-13.2,True
+Exp2 directional bias ci_high xlsr300m,0.9,0.9,True
+Exp2 directional bias estimate mms300m,-3.2,-3.2,True
+Exp2 directional bias ci_low mms300m,-10.0,-10.0,True
+Exp2 directional bias ci_high mms300m,3.6,3.6,True
+Exp2 directional bias estimate w2v2large,-9.0,-9.0,True
+Exp2 directional bias ci_low w2v2large,-19.7,-19.7,True
+Exp2 directional bias ci_high w2v2large,1.2,1.2,True
+Exp2 directional bias estimate hubert_large,-1.9,-1.9,True
+Exp2 directional bias ci_low hubert_large,-9.6,-9.6,True
+Exp2 directional bias ci_high hubert_large,5.3,5.3,True
+Exp3 within_tts indic_parler assamese xlsr300m,96.4,96.4,True
+Exp3 within_tts indic_parler assamese mms300m,95.9,95.9,True
+Exp3 within_tts indic_parler assamese w2v2large,95.0,95.0,True
+Exp3 within_tts indic_parler assamese hubert_large,95.1,95.1,True
+Exp3 human_to_tts indic_parler assamese xlsr300m,63.7,63.7,True
+Exp3 human_to_tts indic_parler assamese mms300m,57.3,57.3,True
+Exp3 human_to_tts indic_parler assamese w2v2large,61.5,61.5,True
+Exp3 human_to_tts indic_parler assamese hubert_large,71.4,71.4,True
+Exp3 within_tts indic_parler bengali xlsr300m,96.4,96.4,True
+Exp3 within_tts indic_parler bengali mms300m,96.6,96.6,True
+Exp3 within_tts indic_parler bengali w2v2large,95.8,95.8,True
+Exp3 within_tts indic_parler bengali hubert_large,95.8,95.8,True
+Exp3 human_to_tts indic_parler bengali xlsr300m,56.5,56.5,True
+Exp3 human_to_tts indic_parler bengali mms300m,51.9,51.9,True
+Exp3 human_to_tts indic_parler bengali w2v2large,52.4,52.4,True
+Exp3 human_to_tts indic_parler bengali hubert_large,61.9,61.9,True
+Exp3 within_tts indic_parler english xlsr300m,94.6,94.6,True
+Exp3 within_tts indic_parler english mms300m,94.5,94.5,True
+Exp3 within_tts indic_parler english w2v2large,93.6,93.6,True
+Exp3 within_tts indic_parler english hubert_large,93.2,93.2,True
+Exp3 human_to_tts indic_parler english xlsr300m,34.7,34.7,True
+Exp3 human_to_tts indic_parler english mms300m,36.4,36.4,True
+Exp3 human_to_tts indic_parler english w2v2large,41.3,41.3,True
+Exp3 human_to_tts indic_parler english hubert_large,34.7,34.7,True
+Exp3 within_tts mms assamese xlsr300m,96.5,96.5,True
+Exp3 within_tts mms assamese mms300m,96.2,96.2,True
+Exp3 within_tts mms assamese w2v2large,93.6,93.6,True
+Exp3 within_tts mms assamese hubert_large,96.7,96.7,True
+Exp3 human_to_tts mms assamese xlsr300m,69.7,69.7,True
+Exp3 human_to_tts mms assamese mms300m,67.0,67.0,True
+Exp3 human_to_tts mms assamese w2v2large,68.0,68.0,True
+Exp3 human_to_tts mms assamese hubert_large,73.9,73.9,True
+Exp3 within_tts mms bengali xlsr300m,96.2,96.2,True
+Exp3 within_tts mms bengali mms300m,96.7,96.7,True
+Exp3 within_tts mms bengali w2v2large,94.9,94.9,True
+Exp3 within_tts mms bengali hubert_large,96.8,96.8,True
+Exp3 human_to_tts mms bengali xlsr300m,65.3,65.3,True
+Exp3 human_to_tts mms bengali mms300m,62.2,62.2,True
+Exp3 human_to_tts mms bengali w2v2large,68.0,68.0,True
+Exp3 human_to_tts mms bengali hubert_large,63.6,63.6,True
+Exp3 within_tts mms english xlsr300m,88.0,88.0,True
+Exp3 within_tts mms english mms300m,89.3,89.3,True
+Exp3 within_tts mms english w2v2large,87.4,87.4,True
+Exp3 within_tts mms english hubert_large,89.8,89.8,True
+Exp3 human_to_tts mms english xlsr300m,60.1,60.1,True
+Exp3 human_to_tts mms english mms300m,59.0,59.0,True
+Exp3 human_to_tts mms english w2v2large,61.3,61.3,True
+Exp3 human_to_tts mms english hubert_large,58.4,58.4,True

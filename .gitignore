@@ -1,0 +1,6 @@
+work/
+data/human/
+data/tts/audio/
+data/tts/textgrids/
+__pycache__/
+*.pyc

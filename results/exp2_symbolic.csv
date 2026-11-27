@@ -1,0 +1,7 @@
+analysis,model,layer,context_type,aggregate,fold,N,N_groups,class_0_count,class_1_count,accuracy,balanced_accuracy,macro_f1,roc_auc,accuracy_fold_sd,balanced_accuracy_fold_sd,macro_f1_fold_sd,roc_auc_fold_sd,accuracy_ci_low,accuracy_ci_high
+symbolic_context_control,surface_sequence,,non_target_symbolic_sequence,fold,0,1425,10,735,690,0.8336842105263158,0.8362466725820763,0.833184410688645,0.8933096716947648,,,,,,
+symbolic_context_control,surface_sequence,,non_target_symbolic_sequence,fold,1,1463,11,672,791,0.9213943950786057,0.9210387694900969,0.9208970935811667,0.975189633375474,,,,,,
+symbolic_context_control,surface_sequence,,non_target_symbolic_sequence,fold,2,1420,12,549,871,0.7556338028169014,0.7742048479753398,0.753471112131769,0.7575928679427579,,,,,,
+symbolic_context_control,surface_sequence,,non_target_symbolic_sequence,fold,3,1425,10,805,620,0.5810526315789474,0.6112151873372069,0.5710127724205676,0.724426968543378,,,,,,
+symbolic_context_control,surface_sequence,,non_target_symbolic_sequence,fold,4,1419,10,492,927,0.8350951374207188,0.8213289657168417,0.8191785745403851,0.9094289648398103,,,,,,
+symbolic_context_control,surface_sequence,,non_target_symbolic_sequence,pooled_oof,,7152,53,3253,3899,0.7860738255033557,0.7802395515982367,0.7820986233846114,0.8530801997280393,0.12839325987711683,0.11452676638563308,0.13095224173867331,0.10649864453245605,0.7066811770950865,0.8599034320485834

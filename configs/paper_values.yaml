@@ -1,0 +1,28 @@
+vowel_atr_peak_accuracy: {xlsr300m: 86.0, mms300m: 86.3, w2v2large: 83.6, hubert_large: 83.9}
+preencoding_accuracy: {xlsr300m: 71.2, mms300m: 70.3, w2v2large: 65.1, hubert_large: 67.0}
+directional_bias_right_minus_left:
+  xlsr300m: [-6.2, -13.2, 0.9]
+  mms300m: [-3.2, -10.0, 3.6]
+  w2v2large: [-9.0, -19.7, 1.2]
+  hubert_large: [-1.9, -9.6, 5.3]
+exp3_accuracy:
+  indic_parler:
+    assamese:
+      within_tts: {xlsr300m: 96.4, mms300m: 95.9, w2v2large: 95.0, hubert_large: 95.1}
+      human_to_tts: {xlsr300m: 63.7, mms300m: 57.3, w2v2large: 61.5, hubert_large: 71.4}
+    bengali:
+      within_tts: {xlsr300m: 96.4, mms300m: 96.6, w2v2large: 95.8, hubert_large: 95.8}
+      human_to_tts: {xlsr300m: 56.5, mms300m: 51.9, w2v2large: 52.4, hubert_large: 61.9}
+    english:
+      within_tts: {xlsr300m: 94.6, mms300m: 94.5, w2v2large: 93.6, hubert_large: 93.2}
+      human_to_tts: {xlsr300m: 34.7, mms300m: 36.4, w2v2large: 41.3, hubert_large: 34.7}
+  mms:
+    assamese:
+      within_tts: {xlsr300m: 96.5, mms300m: 96.2, w2v2large: 93.6, hubert_large: 96.7}
+      human_to_tts: {xlsr300m: 69.7, mms300m: 67.0, w2v2large: 68.0, hubert_large: 73.9}
+    bengali:
+      within_tts: {xlsr300m: 96.2, mms300m: 96.7, w2v2large: 94.9, hubert_large: 96.8}
+      human_to_tts: {xlsr300m: 65.3, mms300m: 62.2, w2v2large: 68.0, hubert_large: 63.6}
+    english:
+      within_tts: {xlsr300m: 88.0, mms300m: 89.3, w2v2large: 87.4, hubert_large: 89.8}
+      human_to_tts: {xlsr300m: 60.1, mms300m: 59.0, w2v2large: 61.3, hubert_large: 58.4}

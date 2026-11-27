@@ -1,0 +1,5 @@
+Model,Layer,True labels,Permuted labels (mean ± SD),Permutations
+XLS-R-300m,22,86.0,66.9 ± 0.4,5
+MMS-300m,22,86.3,67.0 ± 1.0,5
+wav2vec2-large,7,83.6,64.7 ± 0.7,5
+HuBERT-large,2,83.9,67.4 ± 1.0,5
